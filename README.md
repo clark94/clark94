@@ -64,7 +64,7 @@ Le projet utilise la catégorie **Sheet Metal de MVTec AD 2**. La méthode compa
 
 Ces résultats constituent une première référence à améliorer, sans validation industrielle et sans comparaison directe avec le benchmark officiel haute résolution.
 
-Projet personnel indépendant, sans affiliation à Safran.AI ou à MVTec.
+Projet personnel indépendant.
 
 [Code source](https://github.com/clark94/atlas-ad2-vision-rag) · [Démonstration en ligne](https://atlas-ad2-vision-rag-y62jfyjabtzmxhrsccjevz.streamlit.app/)
 
